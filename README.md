@@ -9,15 +9,6 @@
 
   <br/>
 
-  <!-- Profile Picture -->
-  <img
-    src="https://avatars.githubusercontent.com/u/79090382?v=4"
-    width="140"
-    alt="Bishoy Shehata"
-  />
-
-  <br/><br/>
-
   <p>
     Passionate about building clean, scalable, and user-focused
     mobile applications for Android and iOS.
