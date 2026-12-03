@@ -3,6 +3,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:111315,50:29251B,100:AF7603&text=Bishoy%20Shehata&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Mobile%20Application%20Developer&descAlignY=62&descSize=20&animation=twinkling" width="100%" alt="Bishoy Shehata"/>
 
+<img
+  src="https://avatars.githubusercontent.com/u/79090382?v=4"
+  alt="Bishoy Shehata"
+  width="150"
+  height="150"
+  style="border-radius: 50%;"
+/>
 
 <br/>
 
