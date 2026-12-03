@@ -8,11 +8,6 @@
     alt="Bishoy Shehata - Flutter Developer"
   />
 
-  <br/>
-
-  <!-- Professional Introduction -->
-  <h2>Flutter Developer | Building Modern Mobile Experiences</h2>
-
   <p>
     Passionate about building clean, scalable, and user-focused
     mobile applications for Android and iOS.
