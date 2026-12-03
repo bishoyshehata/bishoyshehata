@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <!-- Header Banner -->
@@ -7,6 +6,17 @@
     width="100%"
     alt="Bishoy Shehata - Flutter Developer"
   />
+
+  <br/>
+
+  <!-- Profile Picture -->
+  <img
+    src="https://avatars.githubusercontent.com/u/79090382?v=4"
+    width="140"
+    alt="Bishoy Shehata"
+  />
+
+  <br/><br/>
 
   <p>
     Passionate about building clean, scalable, and user-focused
@@ -27,23 +37,6 @@
 
 ---
 
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:111315,100:AF7603&text=ABOUT%20ME&fontSize=27&fontColor=ffffff&fontAlign=50&fontAlignY=55"
-  width="100%"
-  alt="About Me"
-/>
-
-<div align="center">
-
-### Hi there, I'm Bishoy Shehata 👋
-
-**Flutter & Mobile Application Developer**
-
-</div>
-
-
----
-
 <img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:111315,100:AF7603&text=ABOUT%20ME&fontSize=27&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%" alt="About Me"/>
 
 <div align="center">
@@ -54,18 +47,18 @@
 
 </div>
 
-I'm a Flutter Developer and Computer and Data Science graduate passionate about building modern, scalable, and user-focused mobile applications.
+I'm a Flutter Developer and Computer and Data Science graduate focused on building modern, scalable, and high-performance mobile applications for Android and iOS.
 
-I enjoy turning ideas into practical digital products, developing smooth user experiences, and solving real-world problems through technology.
+I enjoy transforming ideas into practical digital products, developing smooth user experiences, and solving real-world problems through technology.
 
-My experience includes working on applications across different domains, including:
+My experience includes working on applications across different domains:
 
 - 🚗 **Valet & Location-Based Services**
 - 🎓 **Educational Platforms & Video Streaming**
 - 📋 **Productivity & Task Management**
 - 🏢 **Employee Management & Attendance Systems**
 
-I focus on writing maintainable code, building structured applications, integrating APIs, and delivering reliable Android and iOS experiences.
+I focus on writing maintainable code, building structured applications, integrating APIs, and delivering reliable mobile experiences.
 
 **What I care about:**
 - Clean and maintainable code.
@@ -81,47 +74,52 @@ I focus on writing maintainable code, building structured applications, integrat
 ### Mobile Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java,apple&theme=dark" alt="Mobile Development"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio,java&theme=dark" alt="Mobile Development"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Android-Development-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/iOS-Development-000000?style=flat-square&logo=apple&logoColor=white"/>
 </p>
 
 ### Architecture & State Management
 
 <p align="center">
-<img src="https://img.shields.io/badge/BLoC-Architecture-AF7603?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Cubit-State%20Management-29251B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Clean%20Architecture-Design-AF7603?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOLID-Principles-29251B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/BLoC-Architecture-AF7603?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Cubit-State%20Management-29251B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Clean%20Architecture-Design-AF7603?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SOLID-Principles-29251B?style=for-the-badge"/>
 </p>
 
 ### Backend & Integrations
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=firebase,supabase,postman,git,github&theme=dark" alt="Backend and Tools"/>
+  <img src="https://skillicons.dev/icons?i=firebase,postman,git,github&theme=dark" alt="Backend and Integrations"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/REST%20APIs-Integration-AF7603?style=flat-square"/>
-<img src="https://img.shields.io/badge/Dio-HTTP%20Client-29251B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square"/>
-<img src="https://img.shields.io/badge/Push%20Notifications-Mobile-29251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/REST%20APIs-Integration-AF7603?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Dio-HTTP%20Client-29251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Push%20Notifications-Mobile-29251B?style=flat-square"/>
 </p>
 
 ### Mobile Features & Capabilities
 
 <p align="center">
-<img src="https://img.shields.io/badge/Authentication-Secure%20Login-AF7603?style=flat-square"/>
-<img src="https://img.shields.io/badge/Biometrics-Fingerprint-29251B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Maps-Location%20Services-AF7603?style=flat-square"/>
-<img src="https://img.shields.io/badge/QR%20Code-Scanning-29251B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Payments-Integration-AF7603?style=flat-square"/>
-<img src="https://img.shields.io/badge/Media-Audio%20%26%20Video-29251B?style=flat-square"/>
-<img src="https://img.shields.io/badge/Local%20Storage-Offline%20First-AF7603?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Authentication-Secure%20Login-AF7603?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Biometrics-Fingerprint-29251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Maps-Location%20Services-AF7603?style=flat-square"/>
+  <img src="https://img.shields.io/badge/QR%20Code-Scanning-29251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Payments-Integration-AF7603?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Media-Audio%20%26%20Video-29251B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Local%20Storage-Offline%20First-AF7603?style=flat-square"/>
 </p>
 
 ### Development Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,git,github,postman&theme=dark" alt="Development Tools"/>
+  <img src="https://skillicons.dev/icons?i=vscode,figma&theme=dark" alt="Development Tools"/>
 </p>
 
 ---
@@ -224,9 +222,8 @@ Developing educational mobile application experiences, including course manageme
 - 💳 Third-party payment integrations.
 - 🎥 Audio and video playback integrations.
 - 🚀 Application optimization, debugging, and deployment.
-  
----
 
+---
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:111315,100:AF7603&text=LET%27S%20CONNECT&fontSize=27&fontColor=ffffff&fontAlign=50&fontAlignY=55" width="100%" alt="Let's Connect"/>
 
@@ -235,15 +232,15 @@ Developing educational mobile application experiences, including course manageme
 I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new opportunities.
 
 <a href="https://github.com/bishoyshehata">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
 
 <a href="https://www.linkedin.com/in/bishoy-shehata-dev">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:bishoyshehata9@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-AF7603?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-AF7603?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -253,4 +250,4 @@ I'm always interested in connecting with developers, collaborating on interestin
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:111315,50:29251B,100:AF7603&section=footer&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
-
+```
