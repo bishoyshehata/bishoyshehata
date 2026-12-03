@@ -3,7 +3,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:111315,50:29251B,100:AF7603&text=Bishoy%20Shehata&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Mobile%20Application%20Developer&descAlignY=62&descSize=20&animation=twinkling" width="100%" alt="Bishoy Shehata"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=D6A64A&center=true&vCenter=true&width=850&height=55&lines=Flutter+%26+Dart+Developer;Building+Android+%26+iOS+Applications;Turning+Ideas+Into+Real+Products;Clean+Code+%E2%80%A2+Scalable+Architecture+%E2%80%A2+Great+UX;Always+Learning.+Always+Building." alt="Typing introduction"/>
 
 <br/>
 
