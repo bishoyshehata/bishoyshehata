@@ -1,24 +1,60 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:111315,50:29251B,100:AF7603&text=Bishoy%20Shehata&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%26%20Mobile%20Application%20Developer&descAlignY=62&descSize=20&animation=twinkling" width="100%" alt="Bishoy Shehata"/>
+  <!-- Header Banner -->
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:111315,50:29251B,100:AF7603&text=Bishoy%20Shehata&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%7C%20Mobile%20Application%20Developer&descAlignY=60&descSize=19&animation=twinkling"
+    width="100%"
+    alt="Bishoy Shehata - Flutter Developer"
+  />
 
-<img
-  src="https://avatars.githubusercontent.com/u/79090382?v=4"
-  alt="Bishoy Shehata"
-  width="150"
-  height="150"
-  style="border-radius: 50%;"
-/>
+  <br/>
 
-<br/>
+  <!-- Profile Picture -->
+  <img
+    src="https://avatars.githubusercontent.com/u/79090382?v=4"
+    width="155"
+    alt="Bishoy Shehata"
+  />
 
-<img src="https://komarev.com/ghpvc/?username=bishoyshehata&style=for-the-badge&color=AF7603&label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/badge/Flutter-Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
-<img src="https://img.shields.io/badge/Dart-Developer-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/Available-For%20Opportunities-AF7603?style=for-the-badge" alt="Availability"/>
+  <br/><br/>
+
+  <!-- Professional Introduction -->
+  <h2>Flutter Developer | Building Modern Mobile Experiences</h2>
+
+  <p>
+    Passionate about building clean, scalable, and user-focused
+    mobile applications for Android and iOS.
+  </p>
+
+  <br/>
+
+  <!-- Profile Badges -->
+  <img src="https://komarev.com/ghpvc/?username=bishoyshehata&style=for-the-badge&color=AF7603&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Flutter-Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
+  <img src="https://img.shields.io/badge/Dart-Developer-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart Developer"/>
+  <img src="https://img.shields.io/badge/Open%20To-Opportunities-AF7603?style=for-the-badge" alt="Open to Opportunities"/>
+
+  <br/><br/>
 
 </div>
+
+---
+
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&height=65&color=0:111315,100:AF7603&text=ABOUT%20ME&fontSize=27&fontColor=ffffff&fontAlign=50&fontAlignY=55"
+  width="100%"
+  alt="About Me"
+/>
+
+<div align="center">
+
+### Hi there, I'm Bishoy Shehata 👋
+
+**Flutter & Mobile Application Developer**
+
+</div>
+
 
 ---
 
