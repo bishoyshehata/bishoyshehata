@@ -10,15 +10,6 @@
 
   <br/>
 
-  <!-- Profile Picture -->
-  <img
-    src="https://avatars.githubusercontent.com/u/79090382?v=4"
-    width="155"
-    alt="Bishoy Shehata"
-  />
-
-  <br/><br/>
-
   <!-- Professional Introduction -->
   <h2>Flutter Developer | Building Modern Mobile Experiences</h2>
 
